@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.pytest_cache
+.pytest_cache_tests_disabled
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment variables (NEVER commit secrets)
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# NexusSentry specific
+.demo_cache/
+*.jsonl
+package-lock.json
+
+# Frontend (React/Vite)
+frontend/node_modules/
+frontend/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+GUIDE.md
+output/
+
+# Temporary output files
+diff.txt
+fullstack_execution_plan_simple.md
+tests/.tmp_api_tests/
+.artifacts/
